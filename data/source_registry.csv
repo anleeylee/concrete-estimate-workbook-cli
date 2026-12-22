@@ -1,0 +1,12 @@
+source_id,publisher,title,url,source_type,scope,accessed
+SRC-CS-ABOUT,ConcreteSketch,Methodology and parameter data dictionary,https://concretesketch.com/about,publisher methodology,"Constants, provenance and limitations",2026-12-19
+SRC-CS-REBAR,ConcreteSketch,Concrete rebar calculator,https://concretesketch.com/concrete-rebar-calculator,publisher calculator,Grid formulas and worked examples,2026-12-19
+SRC-CS-BLOCK,ConcreteSketch,Concrete block calculator,https://concretesketch.com/concrete-block-calculator,publisher calculator,CMU estimating conventions,2026-12-19
+SRC-QUIKRETE-1101,QUIKRETE,Concrete Mix No. 1101 data sheet,https://www.quikrete.com/pdfs/data_sheet-concrete%20mix%201101.pdf?sl_via=direct,manufacturer data sheet,Nominal bag yields,2026-12-19
+SRC-QUIKRETE-FAST,QUIKRETE,Fast-Setting Concrete Mix No. 1004 data sheet,https://www.quikrete.com/pdfs/data_sheet-fast%20setting%20concrete%20mix%201004-50.pdf,manufacturer data sheet,Fast-setting yields and set-time instructions,2026-12-19
+SRC-CIP6,NRMCA / Aggregate and Ready Mix Association of Minnesota,CIP 6 — Joints in Concrete Slabs on Grade,https://www.armofmn.com/assets/pdf/06pr/,industry guidance mirror,Joint spacing and depth guidance,2026-12-19
+SRC-IRC,UpCodes,IRC R311.7 stairways,https://up.codes/s/stairways-and-handrails,code reference mirror,Residential stair dimensional checks,2026-12-19
+SRC-SOUTHERN,Southern Rebar,Rebar weight per linear foot,https://www.southernrebar.com/reference/rebar-weight-per-linear-foot,manufacturer reference table,Nominal rebar properties,2026-12-19
+SRC-WSDOT,Washington State DOT,Reinforcing Steel Bar Sizes and Unit Weights,https://wsdot.wa.gov/publications/manuals/fulltext/M22-24/CH22.pdf,government reference,Corroborating rebar properties,2026-12-19
+SRC-DUMPSTERS,Dumpsters.com,Concrete weight calculator and disposal guide,https://www.dumpsters.com/resources/concrete-weight-calculator,industry reference,Solid/broken concrete density and example weight limits,2026-12-19
+SRC-CEMEX,CEMEX USA,Block calculator,https://www.cemexusa.com/blocks-calculator,manufacturer calculator,Blocks-per-area convention,2026-12-19

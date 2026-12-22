@@ -1,0 +1,210 @@
+{
+  "name": "concrete-calculator-parameters",
+  "title": "Concrete Calculator Parameter Registry",
+  "version": "1.0.0",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "homepage": "https://concretesketch.com/",
+  "resources": [
+    {
+      "name": "parameter_registry",
+      "path": "parameter_registry.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "parameter_id",
+            "type": "string"
+          },
+          {
+            "name": "category",
+            "type": "string"
+          },
+          {
+            "name": "parameter",
+            "type": "string"
+          },
+          {
+            "name": "value_text",
+            "type": "string"
+          },
+          {
+            "name": "numeric_value",
+            "type": "number"
+          },
+          {
+            "name": "unit",
+            "type": "string"
+          },
+          {
+            "name": "provenance_tier",
+            "type": "string"
+          },
+          {
+            "name": "verification_status",
+            "type": "string"
+          },
+          {
+            "name": "source_url",
+            "type": "string"
+          },
+          {
+            "name": "scope",
+            "type": "string"
+          },
+          {
+            "name": "last_verified",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "source_registry",
+      "path": "source_registry.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "source_id",
+            "type": "string"
+          },
+          {
+            "name": "publisher",
+            "type": "string"
+          },
+          {
+            "name": "title",
+            "type": "string"
+          },
+          {
+            "name": "url",
+            "type": "string"
+          },
+          {
+            "name": "source_type",
+            "type": "string"
+          },
+          {
+            "name": "scope",
+            "type": "string"
+          },
+          {
+            "name": "accessed",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "cost_model_test_cases",
+      "path": "cost_model_test_cases.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "case_id",
+            "type": "string"
+          },
+          {
+            "name": "ready_mix_yd3",
+            "type": "number"
+          },
+          {
+            "name": "reference_ready_mix_usd_per_yd3",
+            "type": "number"
+          },
+          {
+            "name": "area_ft2",
+            "type": "number"
+          },
+          {
+            "name": "reference_labor_usd_per_ft2",
+            "type": "number"
+          },
+          {
+            "name": "short_load_fee_usd",
+            "type": "number"
+          },
+          {
+            "name": "material_tax_rate_pct",
+            "type": "number"
+          },
+          {
+            "name": "markup_pct",
+            "type": "number"
+          },
+          {
+            "name": "subtotal_usd",
+            "type": "number"
+          },
+          {
+            "name": "markup_usd",
+            "type": "number"
+          },
+          {
+            "name": "tax_usd",
+            "type": "number"
+          },
+          {
+            "name": "grand_total_usd",
+            "type": "number"
+          },
+          {
+            "name": "deposit_pct",
+            "type": "number"
+          },
+          {
+            "name": "deposit_due_usd",
+            "type": "number"
+          },
+          {
+            "name": "record_type",
+            "type": "string"
+          },
+          {
+            "name": "scope",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "data_dictionary",
+      "path": "data_dictionary.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "file",
+            "type": "string"
+          },
+          {
+            "name": "field",
+            "type": "string"
+          },
+          {
+            "name": "type",
+            "type": "string"
+          },
+          {
+            "name": "description",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}

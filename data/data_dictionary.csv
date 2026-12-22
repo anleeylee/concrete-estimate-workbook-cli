@@ -1,0 +1,35 @@
+file,field,type,description
+parameter_registry.csv,parameter_id,string,Parameter id.
+parameter_registry.csv,category,string,Category.
+parameter_registry.csv,parameter,string,Parameter.
+parameter_registry.csv,value_text,string,Value text.
+parameter_registry.csv,numeric_value,number,Numeric value.
+parameter_registry.csv,unit,string,Unit.
+parameter_registry.csv,provenance_tier,string,Provenance tier.
+parameter_registry.csv,verification_status,string,Source/provenance verification label; not an engineering certification.
+parameter_registry.csv,source_url,string,Direct source or methodology URL for the row.
+parameter_registry.csv,scope,string,"Applicability, exclusions and required field confirmation."
+parameter_registry.csv,last_verified,string,Date the source or methodology was last checked (YYYY-MM-DD).
+source_registry.csv,source_id,string,Source id.
+source_registry.csv,publisher,string,Publisher.
+source_registry.csv,title,string,Title.
+source_registry.csv,url,string,Url.
+source_registry.csv,source_type,string,Source type.
+source_registry.csv,scope,string,"Applicability, exclusions and required field confirmation."
+source_registry.csv,accessed,string,Accessed.
+cost_model_test_cases.csv,case_id,string,Case id.
+cost_model_test_cases.csv,ready_mix_yd3,number,Ready mix yd3.
+cost_model_test_cases.csv,reference_ready_mix_usd_per_yd3,number,Reference ready mix usd per yd3.
+cost_model_test_cases.csv,area_ft2,number,Area ft2.
+cost_model_test_cases.csv,reference_labor_usd_per_ft2,number,Reference labor usd per ft2.
+cost_model_test_cases.csv,short_load_fee_usd,number,Short load fee usd.
+cost_model_test_cases.csv,material_tax_rate_pct,number,Material tax rate pct.
+cost_model_test_cases.csv,markup_pct,number,Markup pct.
+cost_model_test_cases.csv,subtotal_usd,number,Subtotal usd.
+cost_model_test_cases.csv,markup_usd,number,Markup usd.
+cost_model_test_cases.csv,tax_usd,number,Tax usd.
+cost_model_test_cases.csv,grand_total_usd,number,Grand total usd.
+cost_model_test_cases.csv,deposit_pct,number,Deposit pct.
+cost_model_test_cases.csv,deposit_due_usd,number,Deposit due usd.
+cost_model_test_cases.csv,record_type,string,"Whether the row is source-listed, derived by formula or a synthetic scenario."
+cost_model_test_cases.csv,scope,string,"Applicability, exclusions and required field confirmation."

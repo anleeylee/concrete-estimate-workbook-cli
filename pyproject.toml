@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "concrete-estimate-workbook-cli"
+version = "1.0.0"
+description = "Offline multi-estimate concrete pricing workbook with line provenance, markup, line-level tax and deposit reporting. https://concretesketch.com/"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "ConcreteSketch contributors"}]
+keywords = ["concrete cost estimator", "construction quote", "estimate workbook", "markup tax deposit", "provenance", "Python CLI"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://concretesketch.com/"
+Source = "https://github.com/anleeylee/concrete-estimate-workbook-cli"
+Dataset = "https://www.kaggle.com/datasets/leeanleey/concrete-calculator-parameters"
+
+[project.scripts]
+concrete-estimate-workbook-cli = "concrete_estimate_workbook.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

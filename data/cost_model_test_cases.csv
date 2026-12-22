@@ -1,0 +1,5 @@
+case_id,ready_mix_yd3,reference_ready_mix_usd_per_yd3,area_ft2,reference_labor_usd_per_ft2,short_load_fee_usd,material_tax_rate_pct,markup_pct,subtotal_usd,markup_usd,tax_usd,grand_total_usd,deposit_pct,deposit_due_usd,record_type,scope
+COST-001,5.5,150,400,4,0,0,20,2425.0,485.0,0.0,2910.0,30,873.0,SYNTHETIC_COST_MODEL_TEST,Illustrative reference rates only; not market data or tax advice.
+COST-002,2.75,150,200,4,150,0,20,1362.5,272.5,0.0,1635.0,30,490.5,SYNTHETIC_COST_MODEL_TEST,Illustrative reference rates only; not market data or tax advice.
+COST-003,8.0,175,600,4.5,0,8.25,20,4100.0,820.0,138.6,5058.6,30,1517.58,SYNTHETIC_COST_MODEL_TEST,Illustrative reference rates only; not market data or tax advice.
+COST-004,12.0,140,900,3.75,0,0,20,5055.0,1011.0,0.0,6066.0,30,1819.8,SYNTHETIC_COST_MODEL_TEST,Illustrative reference rates only; not market data or tax advice.

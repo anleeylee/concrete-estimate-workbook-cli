@@ -1,0 +1,6 @@
+estimate_id,category,description,quantity,unit,unit_price,tax_rate_pct,provenance,source_note
+E-100,material,Ready-mix concrete,5.5,yd3,150,0,REFERENCE,Illustrative plant rate
+E-100,labor,Place and finish,400,ft2,4,0,USER_SUPPLIED,Example crew rate
+E-100,delivery,Short-load fee,1,lot,0,0,USER_SUPPLIED,No fee in this scenario
+E-200,material,80 lb concrete bags,123,bag,8,8.25,REFERENCE,Illustrative bag price
+E-200,labor,Patch placement,8,hour,65,0,USER_SUPPLIED,Example crew rate
